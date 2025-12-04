@@ -1,4 +1,4 @@
-# 🏗️ Ollama RAG Pro: Local AI Station
+# Ollama RAG: Asistente IA Local
 
 [![Python](https://img.shields.io/badge/Python-3.13%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.51%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
