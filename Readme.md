@@ -57,5 +57,5 @@ streamlit run app.py
 ---
 
 ## 📸 Demo
-![img.png](img.png)
+![images/img.png](images/img.png)
 ---
